@@ -272,6 +272,7 @@ Remember to always be careful when interacting with third-party dApps. Especiall
 - [Maiar Tokens API](https://maiartokens.com)
 - [Elrond Scan](https://elrondscan.com)
 - [Big Dipper Elrond Explorer](https://elrond.bigdipper.live)
+- [Watchkeeper MCP](https://github.com/watchkeeperapp/watchkeeper-mcp) - Free, read-only MCP server for checking MultiversX Guardian status, decoding transactions, reviewing wallet activity and checking staking provider security.
 
 ## MultiversX Dev groups
 
